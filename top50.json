@@ -500,26 +500,6 @@
     "target_30d": 17.1
   },
   {
-    "ticker": "XYZ",
-    "company": "XYZ",
-    "sector": "\u2014",
-    "last_close": 73.85,
-    "prev_close": 73.54,
-    "drop_pct": 0.42,
-    "volume": 10548300,
-    "vol_ratio": 1.69,
-    "rsi": 43.6,
-    "macd": -1.4356,
-    "bb_pos": 0.351,
-    "score": 17.1,
-    "action": "WAIT",
-    "action_color": "#ff6b6b",
-    "low_52wk": 48.21,
-    "high_52wk": 89.39,
-    "target_5d": 73.94,
-    "target_30d": 74.07
-  },
-  {
     "ticker": "NOW",
     "company": "NOW",
     "sector": "\u2014",
@@ -998,5 +978,25 @@
     "high_52wk": 96.59,
     "target_5d": 82.52,
     "target_30d": 82.88
+  },
+  {
+    "ticker": "PM",
+    "company": "PM",
+    "sector": "\u2014",
+    "last_close": 180.94,
+    "prev_close": 178.92,
+    "drop_pct": 1.13,
+    "volume": 8859100,
+    "vol_ratio": 1.29,
+    "rsi": 42.0,
+    "macd": -3.6663,
+    "bb_pos": 0.315,
+    "score": 16.1,
+    "action": "WAIT",
+    "action_color": "#ff6b6b",
+    "low_52wk": 149.1,
+    "high_52wk": 214.35,
+    "target_5d": 181.55,
+    "target_30d": 182.37
   }
 ]
