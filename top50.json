@@ -980,23 +980,23 @@
     "target_30d": 139.55
   },
   {
-    "ticker": "XLP",
-    "company": "XLP",
+    "ticker": "VTI",
+    "company": "VTI",
     "sector": "\u2014",
-    "last_close": 89.01,
-    "prev_close": 88.37,
+    "last_close": 364.72,
+    "prev_close": 362.11,
     "drop_pct": 0.72,
-    "volume": 4363800,
-    "vol_ratio": 0.27,
-    "rsi": 51.1,
-    "macd": -0.3513,
-    "bb_pos": 0.461,
-    "score": 10.4,
+    "volume": 4003700,
+    "vol_ratio": 0.97,
+    "rsi": 57.3,
+    "macd": -0.6094,
+    "bb_pos": 0.791,
+    "score": 13.9,
     "action": "WAIT",
     "action_color": "#ff6b6b",
-    "low_52wk": 74.31,
-    "high_52wk": 92.81,
-    "target_5d": 89.2,
-    "target_30d": 89.46
+    "low_52wk": 307.77,
+    "high_52wk": 382.96,
+    "target_5d": 365.51,
+    "target_30d": 366.56
   }
 ]
